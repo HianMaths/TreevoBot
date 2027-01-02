@@ -8,6 +8,13 @@
       "when": 1798826442822,
       "tag": "0000_rainy_miss_america",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798860212167,
+      "tag": "0001_brave_thaddeus_ross",
+      "breakpoints": true
     }
   ]
 }
