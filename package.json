@@ -1,8 +1,10 @@
 {
-  "name": "treevobot",
+  "name": "finance-bot",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Assistente financeiro pessoal via Telegram",
+  "main": "dist/main.js",
+  "type": "module",
   "scripts": {
     "build": "tsc",
     "start": "node dist/main.js",
@@ -13,19 +15,8 @@
     "db:studio": "drizzle-kit studio",
     "test": "vitest run"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/HianMaths/TreevoBot.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/HianMaths/TreevoBot/issues"
-  },
-  "homepage": "https://github.com/HianMaths/TreevoBot#readme",
   "dependencies": {
+    "@google/genai": "^3.12.0",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.4",
     "grammy": "^1.48.1",
@@ -33,7 +24,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12",
+    "@types/node": "^22.20.8",
     "@types/pg": "^8.23.1",
     "drizzle-kit": "^0.31.11",
     "typescript": "^7.1.2",
