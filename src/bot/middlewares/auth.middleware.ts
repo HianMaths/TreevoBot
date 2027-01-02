@@ -1,7 +1,7 @@
 
 import type { Context, NextFunction } from "grammy";
 
-import { env } from "../../config/env";
+import { env } from "../../config/env.js";
 
 export async function authMiddleware(
   ctx: Context,
